@@ -1,4 +1,3 @@
-# Proxy 関連の設定
 ## Anaconda
 Anaconda Prompt を立ち上げ、```notepad .condarc``` と打ち、以下をペーストして保存。
 ```
