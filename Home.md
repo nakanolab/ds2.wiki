@@ -1,0 +1,34 @@
+# Proxy 関連の設定
+## Anaconda
+Anaconda Prompt を立ち上げ、```notepad .condarc``` と打ち、以下をペーストして保存。
+```
+ssl_verify: true
+channels:
+  - defaults
+proxy_servers:
+  http: http://wwwproxy.kanazawa-it.ac.jp:8080
+  https: http://wwwproxy.kanazawa-it.ac.jp:8080
+```
+
+## Git
+Git Bash を立ち上げ、以下を入力。
+```
+git config --global http.proxy http://wwwproxy.kanazawa-it.ac.jp:8080
+```
+設定を取り消すには、
+```
+git config --global --unset http.proxy
+```
+とする。いったんリポジトリを ```git clone``` したあとは、そのリポジトリに ```cd``` した上で
+```
+git config http.proxy http://wwwproxy.kanazawa-it.ac.jp:8080
+```
+とすれば、そのリポジトリだけで有効な proxy 設定ができる。
+
+## 一般
+Jupyter notebook の中からネットにアクセス（例えばオープンデータのダウンロードなど）をする必要がある場合には、あらかじめ Anaconda Prompt で
+```
+set http_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
+set https_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
+```
+を打ってから Jupyter notebook を立ち上げるとよい。Windows の環境変数の設定で変更することもできるが、副作用があるかもしれないので、ここではその都度上記コマンドを打つことを推奨する。
