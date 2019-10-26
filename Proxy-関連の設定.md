@@ -1,5 +1,5 @@
 ## Anaconda
-Anaconda Prompt を立ち上げ、```notepad .condarc``` と打ち、以下をペーストして保存。
+Anaconda Prompt を立ち上げ、`notepad .condarc` と打ち、以下をペーストして保存。
 ```
 ssl_verify: true
 channels:
@@ -10,7 +10,7 @@ proxy_servers:
 ```
 
 ## Git
-Git Bash を立ち上げ、以下を入力。
+Git Bash を立ち上げ、以下を入力（設定はホームディレクトリの `.gitconfig` に保存される）。
 ```
 git config --global http.proxy http://wwwproxy.kanazawa-it.ac.jp:8080
 ```
@@ -18,11 +18,11 @@ git config --global http.proxy http://wwwproxy.kanazawa-it.ac.jp:8080
 ```
 git config --global --unset http.proxy
 ```
-とする。いったんリポジトリを ```git clone``` したあとは、そのリポジトリに ```cd``` した上で
+とする。いったんリポジトリを `git clone` したあとは、そのリポジトリに `cd` した上で
 ```
 git config http.proxy http://wwwproxy.kanazawa-it.ac.jp:8080
 ```
-とすれば、そのリポジトリだけで有効な proxy 設定ができる。
+とすれば、そのリポジトリだけで有効な proxy 設定ができる（設定はリポジトリの `.git/config` に保存される）。
 
 ## 一般
 Jupyter notebook の中からネットにアクセス（例えばオープンデータのダウンロードなど）をする必要がある場合には、あらかじめ Anaconda Prompt で
