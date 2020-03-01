@@ -1,7 +1,7 @@
 ### Windows
 1. https://taku910.github.io/mecab/ より mecab-0.996.exe をダウンロード
 2. mecab-0.996.exe を実行（途中文字コードを選択する画面では UTF-8 を選ぶこと）
-3. Anaconda Prompt を開き、`activate ds2` したあとで、`pip install mecab-python-windows` を実行
+3. Anaconda Prompt を開き、`conda activate ds2` したあとで、`pip install mecab-python-windows` を実行
 
 ### Mac
 (https://qiita.com/taroc/items/b9afd914432da08dafc8 より)
