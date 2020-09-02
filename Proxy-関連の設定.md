@@ -9,6 +9,14 @@ proxy_servers:
   https: http://wwwproxy.kanazawa-it.ac.jp:8080
 ```
 
+## pip 他
+pip コマンドでパッケージを追加インストールしたり、Jupyter notebook の中からネットにアクセス（例えばオープンデータのダウンロードなど）をする必要がある場合には、あらかじめ Anaconda Prompt で
+```
+set http_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
+set https_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
+```
+を打ってから該当コマンドを実行するとよい。Windows の環境変数の設定で変更することもできるが、副作用があるかもしれないので、ここではその都度上記コマンドを打つことを推奨する。
+
 ## Git
 Git Bash を立ち上げ、以下を入力（設定はホームディレクトリの `.gitconfig` に保存される）。
 ```
@@ -23,11 +31,3 @@ git config --global --unset http.proxy
 git config http.proxy http://wwwproxy.kanazawa-it.ac.jp:8080
 ```
 とすれば、そのリポジトリだけで有効な proxy 設定ができる（設定はリポジトリの `.git/config` に保存される）。
-
-## 一般
-Jupyter notebook の中からネットにアクセス（例えばオープンデータのダウンロードなど）をする必要がある場合には、あらかじめ Anaconda Prompt で
-```
-set http_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
-set https_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
-```
-を打ってから Jupyter notebook を立ち上げるとよい。Windows の環境変数の設定で変更することもできるが、副作用があるかもしれないので、ここではその都度上記コマンドを打つことを推奨する。
