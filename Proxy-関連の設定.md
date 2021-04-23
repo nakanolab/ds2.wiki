@@ -15,7 +15,11 @@ pip コマンドでパッケージを追加インストールしたり、Jupyter
 set http_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
 set https_proxy=http://wwwproxy.kanazawa-it.ac.jp:8080
 ```
-を打ってから該当コマンドを実行するとよい。Windows の環境変数の設定で変更することもできるが、副作用があるかもしれないので、ここではその都度上記コマンドを打つことを推奨する。
+を打ってから該当コマンドを実行するとよい。Windows の環境変数の設定で変更することもできるが、副作用があるかもしれないので、ここではその都度上記コマンドを打つことを推奨する。また、場合によってはコマンドオプションで指定する必要があるかも知れない。
+```
+pip install --proxy http://wwwproxy.kanazawa-it.ac.jp:8080 package_name
+```
+この辺りは正直に言って、どれが正しくて今後も確実に使える方法なのかはよく分からない。
 
 ## Git
 Git Bash を立ち上げ、以下を入力（設定はホームディレクトリの `.gitconfig` に保存される）。
